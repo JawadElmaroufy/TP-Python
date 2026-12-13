@@ -1,0 +1,1001 @@
+date,produit,categorie,region,quantite,prix_unitaire
+2025-01-01,Souris,Informatique,Nord,3.0,82.74
+2025-01-01,Stylo,Papeterie,Centre,4.0,4.72
+2025-01-02,Souris,Informatique,Centre,6.0,93.74
+2025-01-03,Cahier,Papeterie,Est,4.0,13.14
+2025-01-03,Sac a dos,Accessoires,Nord,5.0,235.3
+2025-01-04,Chaise,Mobilier,Est,1.0,650.13
+2025-01-04,Souris,Informatique,Nord,1.0,89.95
+2025-01-04,Cable USB,Accessoires,Centre,2.0,32.21
+2025-01-05,Lampe,Mobilier,Centre,1.0,126.07
+2025-01-05,Stylo,Papeterie,Est,2.0,4.93
+2025-01-05,Cable USB,Accessoires,Est,1.0,37.54
+2025-01-06,Souris,Informatique,Est,1.0,87.61
+2025-01-06,Stylo,Papeterie,Centre,2.0,5.0
+2025-01-06,Sac a dos,Accessoires,Sud,4.0,232.91
+2025-01-06,Casque,Accessoires,Sud,2.0,247.68
+2025-01-06,Clavier,Informatique,Centre,4.0,197.35
+2025-01-06,Stylo,Papeterie,Centre,3.0,5.08
+2025-01-07,Lampe,Mobilier,Sud,1.0,126.72
+2025-01-07,Clavier,Informatique,Centre,2.0,176.51
+2025-01-07,Lampe,Mobilier,Centre,2.0,114.06
+2025-01-07,Ecran,Informatique,Sud,5.0,1559.04
+2025-01-08,Ecran,Informatique,Nord,2.0,1585.2
+2025-01-08,Lampe,Mobilier,Est,2.0,130.15
+2025-01-08,Cable USB,Accessoires,Nord,3.0,37.61
+2025-01-09,Chaise,Mobilier,Nord,5.0,644.19
+2025-01-09,Lampe,Mobilier,Est,2.0,118.11
+2025-01-09,Cahier,Papeterie,Centre,3.0,11.56
+2025-01-10,Stylo,Papeterie,Centre,6.0,5.32
+2025-01-10,Lampe,Mobilier,Centre,3.0,126.96
+2025-01-10,Clavier,Informatique,Est,2.0,193.36
+2025-01-11,Souris,Informatique,Centre,4.0,93.85
+2025-01-11,Cahier,Papeterie,Centre,4.0,13.0
+2025-01-11,Lampe,Mobilier,Centre,4.0,112.14
+2025-01-11,Cable USB,Accessoires,Centre,4.0,38.14
+2025-01-12,Ecran,Informatique,Sud,2.0,1618.3
+2025-01-12,Souris,Informatique,Nord,3.0,97.16
+2025-01-12,Ecran,Informatique,Centre,5.0,1539.22
+2025-01-12,Lampe,Mobilier,Centre,2.0,119.08
+2025-01-13,Chaise,Mobilier,Centre,2.0,661.03
+2025-01-13,Cahier,Papeterie,Nord,2.0,11.86
+2025-01-13,Sac a dos,Accessoires,Sud,2.0,229.27
+2025-01-14,Sac a dos,Accessoires,Sud,2.0,236.03
+2025-01-14,Sac a dos,Accessoires,Nord,2.0,235.76
+2025-01-14,Clavier,Informatique,Nord,3.0,176.6
+2025-01-14,Souris,Informatique,Centre,3.0,89.89
+2025-01-14,Clavier,Informatique,Centre,,186.95
+2025-01-14,Cahier,Papeterie,Centre,3.0,12.35
+2025-01-14,Chaise,Mobilier,Nord,5.0,635.87
+2025-01-15,Cahier,Papeterie,Sud,2.0,10.84
+2025-01-15,Casque,Accessoires,Centre,6.0,252.23
+2025-01-15,Chaise,Mobilier,Centre,6.0,669.39
+2025-01-15,Ecran,Informatique,Centre,2.0,1517.63
+2025-01-16,Cable USB,Accessoires,Centre,2.0,37.06
+2025-01-16,Casque,Accessoires,Centre,2.0,235.85
+2025-01-16,Lampe,Mobilier,Est,5.0,114.27
+2025-01-16,Ecran,Informatique,Est,4.0,1455.86
+2025-01-17,Cahier,Papeterie,Centre,2.0,10.97
+2025-01-17,Ecran,Informatique,Centre,4.0,1554.24
+2025-01-17,Casque,Accessoires,Est,4.0,254.23
+2025-01-17,Casque,Accessoires,Centre,3.0,251.81
+2025-01-18,Ecran,Informatique,Est,3.0,1484.78
+2025-01-18,Clavier,Informatique,Nord,2.0,177.48
+2025-01-19,Lampe,Mobilier,Centre,3.0,116.55
+2025-01-19,Cahier,Papeterie,Centre,4.0,12.49
+2025-01-19,Clavier,Informatique,Centre,9.0,176.86
+2025-01-19,Cable USB,Accessoires,Sud,5.0,32.64
+2025-01-20,Casque,Accessoires,Centre,1.0,237.96
+2025-01-20,Cahier,Papeterie,Nord,3.0,12.6
+2025-01-21,Sac a dos,Accessoires,Centre,3.0,232.46
+2025-01-21,Ecran,Informatique,Est,6.0,1588.76
+2025-01-22,Chaise,Mobilier,Nord,2.0,655.71
+2025-01-22,Cahier,Papeterie,Est,2.0,11.08
+2025-01-22,Cahier,Papeterie,Centre,2.0,11.3
+2025-01-22,Stylo,Papeterie,Nord,2.0,5.35
+2025-01-23,Souris,Informatique,Nord,4.0,82.91
+2025-01-23,Stylo,Papeterie,Est,1.0,5.36
+2025-01-23,Clavier,Informatique,Centre,4.0,195.16
+2025-01-24,Stylo,Papeterie,Centre,2.0,5.03
+2025-01-24,Clavier,Informatique,Sud,2.0,162.48
+2025-01-24,Clavier,Informatique,Centre,2.0,190.6
+2025-01-24,Cahier,Papeterie,Est,1.0,11.49
+2025-01-24,Cahier,Papeterie,Nord,4.0,11.31
+2025-01-25,Lampe,Mobilier,Centre,3.0,122.01
+2025-01-25,Cable USB,Accessoires,Centre,4.0,38.1
+2025-01-25,Souris,Informatique,Centre,1.0,85.54
+2025-01-26,Ecran,Informatique,Centre,3.0,1642.75
+2025-01-26,Souris,Informatique,Sud,3.0,93.17
+2025-01-26,Sac a dos,Accessoires,Centre,2.0,235.41
+2025-01-26,Ecran,Informatique,Centre,6.0,1594.46
+2025-01-26,Souris,Informatique,Centre,3.0,81.47
+2025-01-26,Chaise,Mobilier,Centre,5.0,687.89
+2025-01-27,Lampe,Mobilier,Nord,3.0,121.33
+2025-01-27,Cahier,Papeterie,Centre,2.0,11.4
+2025-01-27,Lampe,Mobilier,Nord,9.0,110.55
+2025-01-27,Souris,Informatique,Centre,2.0,97.09
+2025-01-27,Chaise,Mobilier,Centre,2.0,634.07
+2025-01-27,Cahier,Papeterie,Centre,3.0,11.93
+2025-01-28,Clavier,Informatique,Est,4.0,190.72
+2025-01-28,Cable USB,Accessoires,Centre,5.0,34.85
+2025-01-29,Ecran,Informatique,Centre,2.0,1556.42
+2025-01-30,Ecran,Informatique,Nord,4.0,1646.63
+2025-01-30,Casque,Accessoires,Centre,3.0,229.08
+2025-01-30,Sac a dos,Accessoires,Nord,4.0,238.83
+2025-01-30,Cahier,Papeterie,Nord,1.0,12.0
+2025-01-31,Cable USB,Accessoires,Est,2.0,38.4
+2025-01-31,Lampe,Mobilier,Centre,,109.38
+2025-01-31,Cahier,Papeterie,Est,8.0,11.53
+2025-02-01,Chaise,Mobilier,Centre,8.0,639.26
+2025-02-01,Lampe,Mobilier,Centre,2.0,123.63
+2025-02-01,Souris,Informatique,Centre,3.0,81.13
+2025-02-02,Lampe,Mobilier,Sud,3.0,125.48
+2025-02-02,Souris,Informatique,,3.0,87.92
+2025-02-03,Souris,Informatique,Centre,6.0,84.87
+2025-02-03,Cable USB,Accessoires,Sud,4.0,35.19
+2025-02-03,Cable USB,Accessoires,Centre,5.0,37.76
+2025-02-04,Cable USB,Accessoires,Centre,2.0,33.0
+2025-02-04,Stylo,Papeterie,Centre,1.0,5.15
+2025-02-05,Souris,Informatique,Sud,2.0,83.89
+2025-02-07,Cahier,Papeterie,Centre,4.0,12.12
+2025-02-07,Cahier,Papeterie,Centre,4.0,11.01
+2025-02-09,Cahier,Papeterie,Centre,5.0,11.58
+2025-02-09,Stylo,Papeterie,Sud,1.0,5.38
+2025-02-09,Cable USB,Accessoires,Sud,2.0,34.07
+2025-02-09,Lampe,Mobilier,Sud,4.0,120.33
+2025-02-10,Casque,Accessoires,Nord,7.0,272.3
+2025-02-11,Souris,Informatique,Sud,1.0,88.13
+2025-02-11,Souris,Informatique,Centre,1.0,90.83
+2025-02-11,Sac a dos,Accessoires,Centre,6.0,218.45
+2025-02-12,Souris,Informatique,Centre,2.0,86.43
+2025-02-12,Clavier,Informatique,Centre,4.0,166.99
+2025-02-12,Clavier,Informatique,Sud,2.0,170.52
+2025-02-13,Ecran,Informatique,Nord,4.0,1547.13
+2025-02-13,Stylo,Papeterie,Sud,4.0,5.15
+2025-02-13,Souris,Informatique,Sud,3.0,90.89
+2025-02-13,Souris,Informatique,Sud,2.0,92.53
+2025-02-14,Souris,Informatique,Sud,4.0,94.73
+2025-02-14,Ecran,Informatique,Est,3.0,1516.69
+2025-02-15,Cable USB,Accessoires,Centre,1.0,35.81
+2025-02-15,Chaise,Mobilier,Sud,2.0,668.88
+2025-02-16,Lampe,Mobilier,Centre,5.0,119.47
+2025-02-17,Ecran,Informatique,Nord,3.0,1477.61
+2025-02-17,Ecran,Informatique,Est,3.0,1546.68
+2025-02-17,Chaise,Mobilier,Sud,8.0,597.58
+2025-02-17,Souris,Informatique,Centre,1.0,81.58
+2025-02-17,Ecran,Informatique,Sud,2.0,1619.52
+2025-02-18,Cahier,Papeterie,Sud,1.0,11.34
+2025-02-19,Cable USB,Accessoires,Nord,4.0,32.97
+2025-02-19,Chaise,Mobilier,Centre,8.0,587.61
+2025-02-20,Cahier,Papeterie,Est,5.0,11.61
+2025-02-20,Ecran,Informatique,Sud,7.0,1645.13
+2025-02-20,Ecran,Informatique,Nord,3.0,1647.32
+2025-02-20,Cable USB,Accessoires,Sud,4.0,35.91
+2025-02-20,Chaise,Mobilier,Centre,3.0,606.36
+2025-02-21,Casque,Accessoires,Est,4.0,235.19
+2025-02-21,Stylo,Papeterie,Nord,2.0,5.37
+2025-02-21,Sac a dos,Accessoires,Est,4.0,210.6
+2025-02-21,Lampe,Mobilier,Centre,2.0,125.51
+2025-02-21,Sac a dos,Accessoires,Nord,3.0,199.33
+2025-02-21,Stylo,Papeterie,Centre,3.0,5.12
+2025-02-22,Sac a dos,Accessoires,Centre,3.0,210.45
+2025-02-23,Lampe,Mobilier,Nord,7.0,109.36
+2025-02-23,Cable USB,Accessoires,Est,3.0,34.23
+2025-02-24,Clavier,Informatique,Centre,2.0,190.53
+2025-02-24,Cahier,Papeterie,Nord,2.0,12.59
+2025-02-26,Ecran,Informatique,Centre,4.0,1606.19
+2025-02-27,Stylo,Papeterie,Sud,5.0,4.95
+2025-02-27,Cahier,Papeterie,Centre,3.0,11.2
+2025-02-27,Sac a dos,Accessoires,Centre,4.0,237.52
+2025-02-27,Stylo,Papeterie,Centre,3.0,5.42
+2025-02-27,Cahier,Papeterie,Sud,3.0,11.25
+2025-02-28,Souris,Informatique,Est,2.0,94.77
+2025-03-01,Casque,Accessoires,Sud,1.0,238.19
+2025-03-02,Sac a dos,Accessoires,Est,6.0,238.69
+2025-03-02,Cahier,Papeterie,Nord,2.0,12.21
+2025-03-02,Clavier,Informatique,Sud,2.0,185.67
+2025-03-02,Sac a dos,Accessoires,Centre,2.0,198.91
+2025-03-02,Cable USB,Accessoires,Centre,3.0,37.23
+2025-03-02,Stylo,Papeterie,Sud,3.0,4.75
+2025-03-02,Lampe,Mobilier,Est,2.0,120.4
+2025-03-03,Stylo,Papeterie,Sud,4.0,5.26
+2025-03-03,Ecran,Informatique,Centre,3.0,1402.4
+2025-03-04,Souris,Informatique,Centre,5.0,88.44
+2025-03-05,Casque,Accessoires,Nord,6.0,253.73
+2025-03-05,Lampe,Mobilier,Nord,1.0,129.2
+2025-03-05,Stylo,Papeterie,Nord,2.0,5.13
+2025-03-06,Souris,Informatique,Centre,2.0,81.4
+2025-03-07,Casque,Accessoires,Nord,4.0,237.43
+2025-03-07,Cable USB,Accessoires,Est,3.0,37.02
+2025-03-07,Souris,Informatique,Nord,1.0,97.32
+2025-03-07,Chaise,Mobilier,Nord,1.0,621.4
+2025-03-08,Sac a dos,Accessoires,Centre,1.0,210.78
+2025-03-08,Cahier,Papeterie,Centre,1.0,11.81
+2025-03-09,Souris,Informatique,Sud,3.0,86.33
+2025-03-09,Cahier,Papeterie,Est,5.0,11.07
+2025-03-09,Chaise,Mobilier,Est,5.0,679.49
+2025-03-09,Souris,Informatique,Nord,2.0,84.2
+2025-03-09,Souris,Informatique,Centre,2.0,90.95
+2025-03-09,Lampe,Mobilier,Est,1.0,119.56
+2025-03-10,Chaise,Mobilier,Centre,1.0,639.88
+2025-03-10,Sac a dos,Accessoires,Centre,7.0,232.62
+2025-03-10,Ecran,Informatique,Sud,1.0,1351.36
+2025-03-11,Sac a dos,Accessoires,Nord,1.0,218.38
+2025-03-12,Chaise,Mobilier,Nord,3.0,596.91
+2025-03-13,Stylo,Papeterie,Centre,3.0,4.91
+2025-03-14,Cahier,Papeterie,Centre,3.0,12.92
+2025-03-14,Casque,Accessoires,Nord,6.0,250.78
+2025-03-14,Cahier,Papeterie,Centre,1.0,11.79
+2025-03-14,Souris,Informatique,Sud,1.0,84.42
+2025-03-15,Lampe,Mobilier,Centre,1.0,111.93
+2025-03-15,Cable USB,Accessoires,Centre,5.0,33.51
+2025-03-15,Stylo,Papeterie,Nord,2.0,5.3
+2025-03-15,Lampe,Mobilier,Nord,4.0,114.52
+2025-03-15,Clavier,Informatique,Nord,3.0,167.52
+2025-03-15,Sac a dos,Accessoires,Centre,4.0,205.58
+2025-03-16,Souris,Informatique,Centre,1.0,89.71
+2025-03-16,Ecran,Informatique,Nord,3.0,1554.31
+2025-03-16,Ecran,Informatique,Est,5.0,1496.2
+2025-03-17,Cable USB,Accessoires,Centre,1.0,33.61
+2025-03-17,Sac a dos,Accessoires,Sud,8.0,235.37
+2025-03-18,Ecran,Informatique,Est,2.0,1611.17
+2025-03-18,Sac a dos,Accessoires,Nord,3.0,228.92
+2025-03-18,Chaise,Mobilier,Sud,4.0,616.08
+2025-03-19,Stylo,Papeterie,Sud,1.0,4.76
+2025-03-19,Stylo,Papeterie,Est,6.0,5.23
+2025-03-20,Chaise,Mobilier,Sud,1.0,707.85
+2025-03-20,Stylo,Papeterie,Sud,4.0,4.86
+2025-03-20,Clavier,Informatique,Centre,3.0,166.72
+2025-03-21,Souris,Informatique,Centre,1.0,83.96
+2025-03-21,Clavier,Informatique,Nord,5.0,197.74
+2025-03-21,Chaise,Mobilier,Centre,4.0,636.34
+2025-03-21,Chaise,Mobilier,Centre,1.0,692.5
+2025-03-21,Casque,Accessoires,Nord,3.0,249.64
+2025-03-21,Chaise,Mobilier,Est,4.0,672.95
+2025-03-22,Souris,Informatique,Centre,2.0,90.13
+2025-03-22,Cable USB,Accessoires,Centre,4.0,37.37
+2025-03-22,Cable USB,Accessoires,Centre,2.0,32.12
+2025-03-22,Cahier,Papeterie,Nord,1.0,12.89
+2025-03-23,Chaise,Mobilier,Centre,2.0,592.3
+2025-03-23,Chaise,Mobilier,Centre,4.0,698.23
+2025-03-23,Souris,Informatique,Centre,2.0,83.03
+2025-03-23,Cable USB,Accessoires,Nord,3.0,37.26
+2025-03-24,Cable USB,Accessoires,Centre,2.0,31.54
+2025-03-25,Chaise,Mobilier,Centre,3.0,645.25
+2025-03-25,Casque,Accessoires,Centre,3.0,260.71
+2025-03-25,Chaise,Mobilier,Est,3.0,603.03
+2025-03-25,Casque,Accessoires,Nord,4.0,244.45
+2025-03-26,Cable USB,Accessoires,Nord,3.0,37.84
+2025-03-26,Sac a dos,Accessoires,Centre,3.0,239.89
+2025-03-26,Cable USB,Accessoires,Centre,4.0,34.55
+2025-03-27,Sac a dos,Accessoires,Centre,5.0,201.86
+2025-03-27,Clavier,Informatique,Nord,3.0,180.15
+2025-03-27,Souris,Informatique,Centre,3.0,82.18
+2025-03-28,Chaise,Mobilier,Centre,2.0,645.43
+2025-03-28,Lampe,Mobilier,Centre,,126.2
+2025-03-28,Cable USB,Accessoires,Nord,1.0,36.95
+2025-03-29,Chaise,Mobilier,Sud,6.0,665.62
+2025-03-29,Chaise,Mobilier,Centre,4.0,588.18
+2025-03-29,Clavier,Informatique,Est,1.0,196.56
+2025-03-29,Ecran,Informatique,Nord,4.0,1612.12
+2025-03-29,Lampe,Mobilier,Centre,5.0,131.94
+2025-03-30,Cahier,Papeterie,Centre,1.0,11.01
+2025-03-30,Sac a dos,Accessoires,Centre,4.0,227.05
+2025-03-31,Souris,Informatique,Est,6.0,84.3
+2025-03-31,Souris,Informatique,Centre,3.0,96.05
+2025-03-31,Cable USB,Accessoires,Sud,5.0,38.02
+2025-03-31,Lampe,Mobilier,Nord,1.0,127.07
+2025-03-31,Cahier,Papeterie,Nord,2.0,11.59
+2025-04-01,Lampe,Mobilier,Nord,1.0,115.78
+2025-04-01,Chaise,Mobilier,Nord,3.0,703.74
+2025-04-01,Clavier,Informatique,Est,1.0,179.51
+2025-04-02,Souris,Informatique,Centre,1.0,94.57
+2025-04-03,Cahier,Papeterie,Nord,2.0,11.92
+2025-04-04,Cable USB,Accessoires,Est,3.0,37.69
+2025-04-04,Sac a dos,Accessoires,Sud,1.0,238.53
+2025-04-05,Stylo,Papeterie,Est,2.0,5.08
+2025-04-05,Clavier,Informatique,Nord,5.0,175.71
+2025-04-05,Souris,Informatique,Centre,4.0,90.86
+2025-04-06,Casque,Accessoires,Est,1.0,258.94
+2025-04-06,Ecran,Informatique,Centre,5.0,1595.14
+2025-04-06,Cahier,Papeterie,Nord,4.0,12.11
+2025-04-06,Ecran,Informatique,Sud,3.0,1403.75
+2025-04-06,Souris,Informatique,Est,4.0,89.52
+2025-04-07,Lampe,Mobilier,Centre,1.0,122.55
+2025-04-07,Souris,Informatique,Nord,1.0,90.39
+2025-04-07,Sac a dos,Accessoires,Sud,1.0,214.01
+2025-04-07,Ecran,Informatique,Centre,1.0,1367.42
+2025-04-08,Cable USB,Accessoires,Centre,6.0,37.37
+2025-04-08,Clavier,Informatique,Centre,4.0,193.0
+2025-04-08,Clavier,Informatique,Nord,2.0,175.07
+2025-04-08,Sac a dos,Accessoires,Sud,5.0,238.95
+2025-04-09,Clavier,Informatique,Centre,4.0,166.67
+2025-04-10,Chaise,Mobilier,Sud,3.0,623.83
+2025-04-10,Cahier,Papeterie,Est,,12.54
+2025-04-10,Chaise,Mobilier,Nord,5.0,695.94
+2025-04-10,Cahier,Papeterie,Centre,1.0,11.69
+2025-04-10,Cable USB,Accessoires,Nord,4.0,33.51
+2025-04-12,Souris,Informatique,Est,2.0,97.99
+2025-04-12,Lampe,Mobilier,Est,5.0,123.91
+2025-04-12,Cahier,Papeterie,Sud,5.0,11.07
+2025-04-13,Lampe,Mobilier,Sud,3.0,109.47
+2025-04-13,Cable USB,Accessoires,Centre,6.0,34.11
+2025-04-14,Souris,Informatique,Nord,3.0,87.4
+2025-04-15,Sac a dos,Accessoires,Est,3.0,205.74
+2025-04-17,Sac a dos,Accessoires,Sud,4.0,209.48
+2025-04-17,Lampe,Mobilier,Nord,4.0,131.59
+2025-04-17,Ecran,Informatique,Est,2.0,1562.86
+2025-04-17,Souris,Informatique,Nord,1.0,82.03
+2025-04-17,Stylo,Papeterie,Nord,7.0,5.5
+2025-04-18,Cable USB,Accessoires,Est,3.0,36.38
+2025-04-18,Lampe,Mobilier,Centre,4.0,126.94
+2025-04-18,Casque,Accessoires,Nord,6.0,254.65
+2025-04-18,Sac a dos,Accessoires,,2.0,228.31
+2025-04-19,Lampe,Mobilier,Centre,6.0,117.14
+2025-04-19,Clavier,Informatique,Centre,6.0,166.06
+2025-04-20,Casque,Accessoires,Est,3.0,269.81
+2025-04-21,Lampe,Mobilier,Sud,2.0,131.18
+2025-04-22,Cable USB,Accessoires,Centre,1.0,34.1
+2025-04-22,Cahier,Papeterie,Sud,2.0,11.28
+2025-04-22,Souris,Informatique,Nord,1.0,96.14
+2025-04-22,Casque,Accessoires,Est,1.0,256.03
+2025-04-22,Cable USB,Accessoires,Centre,4.0,37.49
+2025-04-22,Lampe,Mobilier,Centre,1.0,108.54
+2025-04-23,Souris,Informatique,Sud,4.0,89.05
+2025-04-24,Casque,Accessoires,Est,5.0,272.52
+2025-04-24,Souris,Informatique,Centre,7.0,88.49
+2025-04-24,Clavier,Informatique,Est,,170.86
+2025-04-24,Lampe,Mobilier,Nord,1.0,110.65
+2025-04-24,Stylo,Papeterie,Nord,1.0,4.86
+2025-04-24,Lampe,Mobilier,Sud,3.0,128.73
+2025-04-25,Ecran,Informatique,Sud,6.0,1393.66
+2025-04-25,Sac a dos,Accessoires,Est,1.0,202.99
+2025-04-25,Chaise,Mobilier,Est,1.0,626.38
+2025-04-25,Sac a dos,Accessoires,Est,2.0,211.6
+2025-04-25,Clavier,Informatique,Centre,1.0,174.15
+2025-04-25,Clavier,Informatique,Nord,1.0,172.05
+2025-04-26,Clavier,Informatique,Centre,5.0,177.86
+2025-04-27,Souris,Informatique,,4.0,85.46
+2025-04-27,Cable USB,Accessoires,Centre,5.0,33.42
+2025-04-28,Cahier,Papeterie,Sud,1.0,12.39
+2025-04-28,Clavier,Informatique,Nord,1.0,184.51
+2025-04-29,Casque,Accessoires,Centre,2.0,231.16
+2025-04-30,Casque,Accessoires,Centre,4.0,257.05
+2025-05-01,Souris,Informatique,Nord,2.0,91.65
+2025-05-02,Chaise,Mobilier,Centre,3.0,653.71
+2025-05-02,Souris,Informatique,Centre,2.0,90.46
+2025-05-03,Cable USB,Accessoires,Est,1.0,32.25
+2025-05-03,Lampe,Mobilier,Centre,1.0,123.13
+2025-05-03,Souris,Informatique,Sud,3.0,97.02
+2025-05-03,Clavier,Informatique,Centre,1.0,181.05
+2025-05-03,Casque,Accessoires,Est,3.0,248.78
+2025-05-04,Souris,Informatique,Sud,3.0,81.79
+2025-05-05,Souris,Informatique,Centre,1.0,86.48
+2025-05-06,Chaise,Mobilier,Centre,4.0,585.2
+2025-05-06,Stylo,Papeterie,Sud,2.0,5.42
+2025-05-06,Cahier,Papeterie,Centre,2.0,11.09
+2025-05-06,Casque,Accessoires,Nord,1.0,265.43
+2025-05-07,Cahier,Papeterie,Centre,3.0,11.98
+2025-05-07,Cahier,Papeterie,Centre,2.0,12.95
+2025-05-07,Souris,Informatique,Est,2.0,94.13
+2025-05-07,Sac a dos,Accessoires,Centre,1.0,225.53
+2025-05-08,Stylo,Papeterie,Centre,3.0,5.38
+2025-05-08,Ecran,Informatique,Nord,2.0,1523.66
+2025-05-09,Ecran,Informatique,Centre,3.0,1512.5
+2025-05-09,Casque,Accessoires,Sud,2.0,242.02
+2025-05-09,Sac a dos,Accessoires,Centre,5.0,224.58
+2025-05-10,Cable USB,Accessoires,Est,4.0,37.4
+2025-05-11,Ecran,Informatique,Est,3.0,1496.29
+2025-05-11,Lampe,Mobilier,Est,2.0,125.25
+2025-05-12,Ecran,Informatique,Centre,2.0,1389.47
+2025-05-12,Sac a dos,Accessoires,Est,5.0,227.95
+2025-05-12,Stylo,Papeterie,Nord,3.0,4.56
+2025-05-12,Sac a dos,Accessoires,Nord,3.0,205.53
+2025-05-13,Clavier,Informatique,Sud,,192.67
+2025-05-14,Lampe,Mobilier,Est,1.0,123.66
+2025-05-14,Chaise,Mobilier,Centre,5.0,653.97
+2025-05-14,Souris,Informatique,Centre,2.0,82.85
+2025-05-14,Cahier,Papeterie,Sud,2.0,13.13
+2025-05-14,Clavier,Informatique,,3.0,181.11
+2025-05-15,Lampe,Mobilier,Centre,2.0,109.5
+2025-05-16,Stylo,Papeterie,Centre,2.0,5.33
+2025-05-17,Souris,Informatique,,3.0,93.59
+2025-05-17,Sac a dos,Accessoires,Centre,4.0,218.16
+2025-05-17,Ecran,Informatique,Sud,3.0,1561.3
+2025-05-17,Stylo,Papeterie,Centre,2.0,4.92
+2025-05-18,Cahier,Papeterie,Sud,3.0,11.85
+2025-05-18,Cable USB,Accessoires,Centre,4.0,34.13
+2025-05-18,Clavier,Informatique,Centre,7.0,185.9
+2025-05-19,Cahier,Papeterie,Centre,6.0,11.9
+2025-05-19,Casque,Accessoires,Est,3.0,254.52
+2025-05-20,Clavier,Informatique,Centre,3.0,180.07
+2025-05-20,Stylo,Papeterie,Centre,1.0,5.21
+2025-05-21,Clavier,Informatique,Sud,2.0,187.37
+2025-05-22,Cable USB,Accessoires,Centre,2.0,33.67
+2025-05-22,Cahier,Papeterie,Centre,3.0,11.64
+2025-05-23,Cahier,Papeterie,Sud,1.0,12.53
+2025-05-23,Clavier,Informatique,Nord,1.0,173.85
+2025-05-23,Sac a dos,Accessoires,Centre,2.0,205.19
+2025-05-23,Souris,Informatique,Sud,1.0,96.03
+2025-05-24,Ecran,Informatique,Nord,8.0,1412.6
+2025-05-24,Casque,Accessoires,Sud,,244.23
+2025-05-24,Lampe,Mobilier,Sud,2.0,117.4
+2025-05-24,Chaise,Mobilier,Nord,3.0,689.82
+2025-05-24,Chaise,Mobilier,Centre,1.0,648.87
+2025-05-24,Clavier,Informatique,Est,2.0,191.62
+2025-05-24,Souris,Informatique,Centre,1.0,85.07
+2025-05-25,Stylo,Papeterie,Nord,1.0,4.99
+2025-05-25,Casque,Accessoires,Est,4.0,260.59
+2025-05-25,Clavier,Informatique,Nord,4.0,185.79
+2025-05-26,Stylo,Papeterie,Est,5.0,4.94
+2025-05-26,Ecran,Informatique,Nord,4.0,1606.42
+2025-05-26,Souris,Informatique,Centre,2.0,96.4
+2025-05-27,Ecran,Informatique,Est,1.0,1601.55
+2025-05-29,Souris,Informatique,Est,2.0,97.09
+2025-05-29,Casque,Accessoires,Sud,2.0,253.63
+2025-05-29,Stylo,Papeterie,Sud,2.0,4.8
+2025-05-29,Souris,Informatique,Est,6.0,86.81
+2025-05-29,Cable USB,Accessoires,Centre,5.0,36.46
+2025-05-30,Ecran,Informatique,Nord,2.0,1638.56
+2025-05-30,Casque,Accessoires,Centre,7.0,255.14
+2025-05-30,Cahier,Papeterie,Est,3.0,11.02
+2025-05-30,Ecran,Informatique,Nord,,1411.75
+2025-05-30,Cahier,Papeterie,Centre,3.0,11.94
+2025-05-31,Cahier,Papeterie,Centre,1.0,11.32
+2025-05-31,Cable USB,Accessoires,Est,1.0,37.48
+2025-05-31,Stylo,Papeterie,Est,6.0,4.83
+2025-05-31,Cahier,Papeterie,Centre,6.0,12.74
+2025-05-31,Ecran,Informatique,Est,4.0,1611.9
+2025-05-31,Sac a dos,Accessoires,Centre,4.0,225.08
+2025-05-31,Souris,Informatique,Centre,4.0,92.85
+2025-05-31,Lampe,Mobilier,Centre,4.0,118.43
+2025-06-01,Cable USB,Accessoires,Centre,,38.45
+2025-06-01,Sac a dos,Accessoires,Nord,2.0,237.48
+2025-06-02,Sac a dos,Accessoires,Centre,2.0,238.96
+2025-06-02,Casque,Accessoires,Est,2.0,226.01
+2025-06-02,Ecran,Informatique,Est,4.0,1541.59
+2025-06-02,Lampe,Mobilier,Centre,3.0,114.41
+2025-06-02,Clavier,Informatique,Sud,5.0,179.12
+2025-06-03,Souris,Informatique,Nord,1.0,92.64
+2025-06-03,Clavier,Informatique,Sud,2.0,184.28
+2025-06-03,Stylo,Papeterie,Centre,2.0,5.36
+2025-06-04,Clavier,Informatique,Centre,3.0,180.53
+2025-06-04,Cable USB,Accessoires,Centre,2.0,33.86
+2025-06-04,Souris,Informatique,Centre,6.0,96.41
+2025-06-05,Stylo,Papeterie,Centre,2.0,5.02
+2025-06-05,Sac a dos,Accessoires,Sud,4.0,230.9
+2025-06-06,Cable USB,Accessoires,Sud,4.0,35.89
+2025-06-06,Stylo,Papeterie,Sud,3.0,5.18
+2025-06-06,Souris,Informatique,Nord,3.0,98.2
+2025-06-07,Souris,Informatique,Centre,5.0,92.8
+2025-06-07,Casque,Accessoires,Nord,6.0,238.94
+2025-06-07,Casque,Accessoires,Centre,5.0,266.82
+2025-06-08,Clavier,Informatique,Sud,4.0,184.83
+2025-06-09,Stylo,Papeterie,Centre,5.0,5.24
+2025-06-10,Sac a dos,Accessoires,Centre,2.0,224.67
+2025-06-10,Casque,Accessoires,Nord,3.0,235.03
+2025-06-10,Chaise,Mobilier,Centre,4.0,610.68
+2025-06-11,Stylo,Papeterie,Sud,1.0,5.42
+2025-06-11,Clavier,Informatique,Centre,1.0,181.66
+2025-06-11,Lampe,Mobilier,Nord,6.0,127.42
+2025-06-12,Lampe,Mobilier,Est,2.0,123.26
+2025-06-13,Ecran,Informatique,Centre,6.0,1443.12
+2025-06-13,Souris,Informatique,Sud,4.0,91.44
+2025-06-14,Cahier,Papeterie,Est,3.0,12.87
+2025-06-14,Chaise,Mobilier,Nord,1.0,674.14
+2025-06-15,Ecran,Informatique,Sud,3.0,1644.28
+2025-06-15,Chaise,Mobilier,Nord,2.0,682.59
+2025-06-16,Clavier,Informatique,Centre,3.0,189.48
+2025-06-17,Cahier,Papeterie,Est,4.0,11.83
+2025-06-17,Lampe,Mobilier,Nord,2.0,130.36
+2025-06-17,Stylo,Papeterie,Est,2.0,4.94
+2025-06-17,Ecran,Informatique,Est,2.0,1408.04
+2025-06-17,Chaise,Mobilier,Sud,1.0,661.12
+2025-06-18,Souris,Informatique,Nord,2.0,96.67
+2025-06-18,Ecran,Informatique,Centre,2.0,1537.22
+2025-06-18,Cahier,Papeterie,,3.0,11.23
+2025-06-19,Ecran,Informatique,Nord,4.0,1498.78
+2025-06-19,Ecran,Informatique,Nord,3.0,1354.53
+2025-06-19,Lampe,Mobilier,Nord,2.0,112.48
+2025-06-20,Casque,Accessoires,Centre,2.0,263.73
+2025-06-20,Souris,Informatique,Sud,5.0,86.14
+2025-06-20,Casque,Accessoires,Centre,3.0,270.98
+2025-06-20,Souris,Informatique,Centre,,94.89
+2025-06-20,Chaise,Mobilier,Centre,1.0,605.48
+2025-06-21,Chaise,Mobilier,Centre,3.0,611.43
+2025-06-22,Lampe,Mobilier,Nord,2.0,127.53
+2025-06-22,Souris,Informatique,Centre,2.0,88.25
+2025-06-22,Cahier,Papeterie,Centre,4.0,11.03
+2025-06-22,Casque,Accessoires,Sud,2.0,230.47
+2025-06-23,Sac a dos,Accessoires,Centre,2.0,232.05
+2025-06-23,Sac a dos,Accessoires,Sud,4.0,226.45
+2025-06-24,Clavier,Informatique,Centre,5.0,169.17
+2025-06-24,Souris,Informatique,Centre,4.0,91.62
+2025-06-26,Ecran,Informatique,Est,4.0,1384.71
+2025-06-26,Cahier,Papeterie,Est,2.0,10.98
+2025-06-26,Sac a dos,Accessoires,Nord,2.0,240.0
+2025-06-27,Sac a dos,Accessoires,Nord,3.0,224.83
+2025-06-27,Sac a dos,Accessoires,Sud,3.0,239.89
+2025-06-27,Clavier,Informatique,Nord,3.0,163.34
+2025-06-28,Sac a dos,Accessoires,Nord,1.0,207.42
+2025-06-28,Chaise,Mobilier,Nord,1.0,643.13
+2025-06-29,Ecran,Informatique,Centre,2.0,1649.11
+2025-06-29,Cahier,Papeterie,Centre,2.0,12.82
+2025-06-29,Sac a dos,Accessoires,Centre,2.0,233.49
+2025-06-29,Clavier,Informatique,Sud,1.0,182.41
+2025-06-30,Ecran,Informatique,Nord,5.0,1369.81
+2025-06-30,Stylo,Papeterie,Sud,1.0,5.03
+2025-06-30,Sac a dos,Accessoires,Centre,1.0,241.42
+2025-07-01,Souris,Informatique,Nord,3.0,89.09
+2025-07-02,Casque,Accessoires,Centre,5.0,261.26
+2025-07-02,Souris,Informatique,Centre,2.0,94.0
+2025-07-02,Clavier,Informatique,Nord,3.0,184.96
+2025-07-02,Stylo,Papeterie,Est,2.0,4.73
+2025-07-02,Casque,Accessoires,Nord,3.0,257.94
+2025-07-03,Chaise,Mobilier,Centre,3.0,678.91
+2025-07-04,Chaise,Mobilier,Est,3.0,597.83
+2025-07-04,Cahier,Papeterie,Sud,5.0,12.17
+2025-07-04,Clavier,Informatique,Est,4.0,191.84
+2025-07-04,Stylo,Papeterie,Centre,,5.12
+2025-07-04,Cahier,Papeterie,Centre,4.0,11.04
+2025-07-05,Souris,Informatique,Nord,2.0,99.0
+2025-07-06,Stylo,Papeterie,Centre,2.0,5.13
+2025-07-06,Souris,Informatique,Est,1.0,93.93
+2025-07-06,Lampe,Mobilier,Est,7.0,115.77
+2025-07-07,Sac a dos,Accessoires,Sud,2.0,219.94
+2025-07-08,Ecran,Informatique,Sud,1.0,1434.33
+2025-07-08,Cable USB,Accessoires,Est,1.0,33.54
+2025-07-08,Souris,Informatique,Sud,5.0,93.22
+2025-07-09,Stylo,Papeterie,Est,3.0,5.11
+2025-07-10,Chaise,Mobilier,,1.0,693.68
+2025-07-10,Ecran,Informatique,Sud,3.0,1630.13
+2025-07-10,Lampe,Mobilier,Sud,1.0,118.86
+2025-07-10,Cahier,Papeterie,Centre,2.0,11.01
+2025-07-10,Cahier,Papeterie,Centre,1.0,12.7
+2025-07-10,Souris,Informatique,Centre,1.0,94.91
+2025-07-10,Casque,Accessoires,Nord,3.0,236.62
+2025-07-11,Lampe,Mobilier,Centre,1.0,117.12
+2025-07-11,Cable USB,Accessoires,Sud,1.0,38.11
+2025-07-11,Casque,Accessoires,Nord,2.0,243.21
+2025-07-12,Cable USB,Accessoires,Centre,4.0,34.41
+2025-07-12,Chaise,Mobilier,Nord,3.0,594.48
+2025-07-12,Souris,Informatique,Centre,1.0,98.62
+2025-07-12,Casque,Accessoires,Centre,1.0,234.69
+2025-07-13,Lampe,Mobilier,Centre,4.0,108.76
+2025-07-13,Cable USB,Accessoires,Centre,1.0,36.32
+2025-07-14,Cable USB,Accessoires,Centre,2.0,31.69
+2025-07-14,Stylo,Papeterie,Centre,1.0,4.64
+2025-07-14,Souris,Informatique,Centre,2.0,95.16
+2025-07-15,Lampe,Mobilier,Nord,5.0,113.1
+2025-07-15,Clavier,Informatique,Centre,4.0,183.26
+2025-07-15,Chaise,Mobilier,Est,4.0,692.29
+2025-07-15,Stylo,Papeterie,Est,4.0,4.56
+2025-07-16,Casque,Accessoires,Nord,3.0,254.8
+2025-07-16,Cahier,Papeterie,Centre,2.0,11.41
+2025-07-16,Stylo,Papeterie,Sud,2.0,5.14
+2025-07-17,Ecran,Informatique,Sud,5.0,1396.9
+2025-07-17,Clavier,Informatique,Centre,3.0,165.63
+2025-07-18,Souris,Informatique,Centre,6.0,95.31
+2025-07-20,Cable USB,Accessoires,Centre,2.0,38.35
+2025-07-20,Cable USB,Accessoires,Centre,1.0,34.2
+2025-07-20,Lampe,Mobilier,Nord,,114.83
+2025-07-21,Souris,Informatique,Nord,2.0,83.0
+2025-07-21,Casque,Accessoires,Est,2.0,254.26
+2025-07-22,Cable USB,Accessoires,Nord,1.0,33.51
+2025-07-22,Ecran,Informatique,Nord,4.0,1484.94
+2025-07-22,Sac a dos,Accessoires,Sud,6.0,223.23
+2025-07-22,Cahier,Papeterie,Centre,5.0,12.1
+2025-07-23,Cable USB,Accessoires,Sud,3.0,37.06
+2025-07-23,Lampe,Mobilier,Est,2.0,112.56
+2025-07-23,Cahier,Papeterie,Est,1.0,12.33
+2025-07-24,Chaise,Mobilier,Nord,3.0,672.12
+2025-07-25,Casque,Accessoires,Nord,2.0,230.82
+2025-07-25,Souris,Informatique,Centre,7.0,92.59
+2025-07-25,Ecran,Informatique,Est,4.0,1606.51
+2025-07-26,Clavier,Informatique,Centre,2.0,181.53
+2025-07-26,Stylo,Papeterie,Nord,2.0,5.19
+2025-07-27,Souris,Informatique,Centre,5.0,87.18
+2025-07-27,Ecran,Informatique,Centre,7.0,1616.93
+2025-07-27,Ecran,Informatique,Nord,5.0,1418.19
+2025-07-27,Lampe,Mobilier,Centre,3.0,115.39
+2025-07-27,Stylo,Papeterie,Centre,2.0,4.86
+2025-07-28,Casque,Accessoires,Sud,4.0,237.94
+2025-07-28,Stylo,Papeterie,Nord,,5.15
+2025-07-28,Stylo,Papeterie,Centre,2.0,5.27
+2025-07-29,Lampe,Mobilier,Sud,6.0,125.9
+2025-07-29,Souris,Informatique,Nord,2.0,94.44
+2025-07-29,Lampe,Mobilier,Sud,4.0,122.47
+2025-07-29,Clavier,Informatique,Sud,2.0,173.91
+2025-07-31,Chaise,Mobilier,Sud,1.0,635.21
+2025-07-31,Chaise,Mobilier,Est,1.0,703.0
+2025-07-31,Clavier,Informatique,Sud,1.0,163.47
+2025-08-01,Clavier,Informatique,Nord,2.0,179.11
+2025-08-01,Lampe,Mobilier,Centre,4.0,116.12
+2025-08-03,Souris,Informatique,Centre,3.0,97.98
+2025-08-03,Ecran,Informatique,Centre,2.0,1360.28
+2025-08-03,Cahier,Papeterie,Centre,4.0,11.07
+2025-08-04,Casque,Accessoires,Sud,3.0,248.16
+2025-08-04,Stylo,Papeterie,Centre,2.0,5.43
+2025-08-04,Souris,Informatique,Centre,4.0,85.35
+2025-08-04,Chaise,Mobilier,Centre,1.0,662.67
+2025-08-05,Chaise,Mobilier,Sud,3.0,653.45
+2025-08-06,Sac a dos,Accessoires,Est,1.0,229.31
+2025-08-06,Stylo,Papeterie,Centre,3.0,5.46
+2025-08-06,Souris,Informatique,Nord,3.0,82.43
+2025-08-06,Souris,Informatique,Est,2.0,89.18
+2025-08-06,Cahier,Papeterie,Nord,7.0,12.0
+2025-08-07,Casque,Accessoires,,1.0,228.9
+2025-08-08,Cahier,Papeterie,Centre,3.0,12.93
+2025-08-08,Lampe,Mobilier,Centre,5.0,113.36
+2025-08-09,Cahier,Papeterie,Nord,3.0,11.21
+2025-08-10,Chaise,Mobilier,Nord,3.0,641.36
+2025-08-11,Sac a dos,Accessoires,Centre,5.0,203.01
+2025-08-12,Lampe,Mobilier,Sud,3.0,113.66
+2025-08-13,Stylo,Papeterie,Est,3.0,5.29
+2025-08-13,Cahier,Papeterie,,3.0,11.19
+2025-08-13,Stylo,Papeterie,Centre,1.0,4.94
+2025-08-14,Souris,Informatique,Est,3.0,88.35
+2025-08-15,Lampe,Mobilier,Sud,2.0,123.98
+2025-08-15,Clavier,Informatique,Centre,4.0,188.25
+2025-08-15,Cahier,Papeterie,Centre,3.0,11.6
+2025-08-16,Chaise,Mobilier,Est,3.0,638.19
+2025-08-16,Casque,Accessoires,Est,3.0,272.02
+2025-08-16,Souris,Informatique,Sud,1.0,83.43
+2025-08-17,Sac a dos,Accessoires,Sud,3.0,239.26
+2025-08-17,Casque,Accessoires,Est,2.0,266.14
+2025-08-17,Sac a dos,Accessoires,Est,3.0,215.39
+2025-08-17,Casque,Accessoires,Centre,1.0,227.16
+2025-08-17,Stylo,Papeterie,Centre,4.0,5.15
+2025-08-17,Chaise,Mobilier,Centre,3.0,706.53
+2025-08-18,Cahier,Papeterie,Centre,3.0,12.12
+2025-08-18,Sac a dos,Accessoires,Centre,1.0,237.79
+2025-08-18,Sac a dos,Accessoires,Nord,6.0,229.76
+2025-08-19,Cahier,Papeterie,Est,3.0,11.74
+2025-08-19,Lampe,Mobilier,Centre,,130.43
+2025-08-21,Ecran,Informatique,Sud,2.0,1645.6
+2025-08-21,Ecran,Informatique,Centre,7.0,1396.55
+2025-08-21,Cahier,Papeterie,Est,1.0,12.09
+2025-08-22,Chaise,Mobilier,Centre,2.0,691.1
+2025-08-22,Chaise,Mobilier,Est,2.0,696.78
+2025-08-22,Stylo,Papeterie,Sud,3.0,5.25
+2025-08-22,Lampe,Mobilier,Sud,4.0,126.86
+2025-08-22,Cable USB,Accessoires,Sud,6.0,32.48
+2025-08-22,Ecran,Informatique,Est,5.0,1585.92
+2025-08-22,Souris,Informatique,Est,3.0,81.26
+2025-08-22,Souris,Informatique,Sud,1.0,82.89
+2025-08-22,Casque,Accessoires,Nord,3.0,268.28
+2025-08-23,Casque,Accessoires,Est,2.0,246.52
+2025-08-23,Clavier,Informatique,Centre,1.0,192.1
+2025-08-23,Chaise,Mobilier,Est,4.0,676.83
+2025-08-23,Ecran,Informatique,Nord,1.0,1465.97
+2025-08-25,Clavier,Informatique,Centre,2.0,177.89
+2025-08-25,Souris,Informatique,Sud,3.0,92.93
+2025-08-26,Souris,Informatique,Centre,1.0,85.6
+2025-08-26,Stylo,Papeterie,Est,1.0,5.3
+2025-08-26,Sac a dos,Accessoires,Sud,5.0,211.12
+2025-08-26,Cahier,Papeterie,Nord,7.0,12.41
+2025-08-26,Casque,Accessoires,Centre,5.0,271.16
+2025-08-27,Souris,Informatique,Centre,3.0,91.44
+2025-08-27,Casque,Accessoires,Est,6.0,238.68
+2025-08-27,Chaise,Mobilier,Centre,3.0,697.35
+2025-08-28,Chaise,Mobilier,Est,5.0,714.58
+2025-08-29,Clavier,Informatique,Centre,3.0,182.6
+2025-08-29,Clavier,Informatique,Centre,1.0,183.6
+2025-08-29,Casque,Accessoires,Centre,5.0,233.57
+2025-08-30,Lampe,Mobilier,Est,3.0,129.61
+2025-08-30,Ecran,Informatique,Sud,2.0,1392.63
+2025-08-30,Sac a dos,Accessoires,Nord,1.0,231.0
+2025-08-31,Cable USB,Accessoires,Nord,2.0,32.45
+2025-08-31,Souris,Informatique,Est,1.0,92.07
+2025-09-01,Souris,Informatique,Sud,3.0,89.25
+2025-09-01,Ecran,Informatique,Sud,3.0,1458.49
+2025-09-01,Cable USB,Accessoires,Centre,3.0,32.88
+2025-09-01,Ecran,Informatique,Sud,5.0,1386.02
+2025-09-01,Casque,Accessoires,Est,4.0,251.52
+2025-09-02,Clavier,Informatique,Centre,,166.61
+2025-09-02,Clavier,Informatique,Est,3.0,192.4
+2025-09-03,Clavier,Informatique,Centre,8.0,195.36
+2025-09-05,Casque,Accessoires,Centre,8.0,261.68
+2025-09-05,Cable USB,Accessoires,Centre,4.0,33.57
+2025-09-06,Ecran,Informatique,Centre,2.0,1610.54
+2025-09-06,Souris,Informatique,Nord,3.0,93.27
+2025-09-07,Souris,Informatique,Centre,5.0,83.0
+2025-09-07,Stylo,Papeterie,Est,3.0,4.66
+2025-09-07,Casque,Accessoires,Centre,3.0,246.36
+2025-09-07,Stylo,Papeterie,Sud,3.0,4.88
+2025-09-07,Stylo,Papeterie,Est,4.0,4.57
+2025-09-07,Clavier,Informatique,Centre,3.0,182.08
+2025-09-08,Souris,Informatique,Nord,4.0,98.76
+2025-09-08,Chaise,Mobilier,Nord,1.0,585.83
+2025-09-09,Lampe,Mobilier,Sud,2.0,130.56
+2025-09-09,Stylo,Papeterie,Centre,2.0,4.7
+2025-09-09,Clavier,Informatique,Sud,4.0,180.91
+2025-09-09,Souris,Informatique,Centre,4.0,82.35
+2025-09-10,Casque,Accessoires,Nord,8.0,230.45
+2025-09-10,Clavier,Informatique,Centre,5.0,169.15
+2025-09-10,Clavier,Informatique,Sud,4.0,175.32
+2025-09-11,Lampe,Mobilier,Centre,4.0,123.16
+2025-09-11,Casque,Accessoires,Nord,13.0,242.48
+2025-09-11,Stylo,Papeterie,Est,3.0,4.96
+2025-09-11,Ecran,Informatique,Est,5.0,1469.04
+2025-09-12,Sac a dos,Accessoires,Centre,5.0,232.03
+2025-09-12,Stylo,Papeterie,Nord,4.0,4.55
+2025-09-13,Souris,Informatique,Sud,5.0,83.56
+2025-09-13,Cahier,Papeterie,Nord,5.0,11.13
+2025-09-14,Souris,Informatique,Centre,,84.9
+2025-09-14,Cable USB,Accessoires,Nord,3.0,32.07
+2025-09-14,Chaise,Mobilier,Sud,6.0,631.58
+2025-09-15,Cable USB,Accessoires,Sud,4.0,34.02
+2025-09-15,Clavier,Informatique,Nord,2.0,166.65
+2025-09-15,Clavier,Informatique,Centre,2.0,179.22
+2025-09-15,Lampe,Mobilier,Sud,3.0,122.44
+2025-09-16,Souris,Informatique,Nord,2.0,89.06
+2025-09-16,Clavier,Informatique,Est,2.0,166.06
+2025-09-17,Sac a dos,Accessoires,Sud,3.0,213.97
+2025-09-18,Stylo,Papeterie,Centre,7.0,4.53
+2025-09-18,Souris,Informatique,Nord,,82.85
+2025-09-18,Chaise,Mobilier,Centre,6.0,655.21
+2025-09-19,Souris,Informatique,Centre,6.0,81.53
+2025-09-19,Ecran,Informatique,Centre,4.0,1398.21
+2025-09-19,Cable USB,Accessoires,Centre,5.0,34.08
+2025-09-20,Casque,Accessoires,Sud,2.0,238.42
+2025-09-21,Clavier,Informatique,Sud,4.0,171.23
+2025-09-21,Cable USB,Accessoires,Centre,7.0,37.07
+2025-09-22,Casque,Accessoires,Est,11.0,239.79
+2025-09-22,Cable USB,Accessoires,Centre,7.0,31.65
+2025-09-22,Sac a dos,Accessoires,Centre,2.0,238.13
+2025-09-23,Clavier,Informatique,Centre,1.0,180.62
+2025-09-23,Ecran,Informatique,Centre,5.0,1501.3
+2025-09-24,Cahier,Papeterie,Nord,5.0,12.69
+2025-09-24,Clavier,Informatique,Sud,1.0,181.43
+2025-09-25,Souris,Informatique,Centre,7.0,92.45
+2025-09-25,Lampe,Mobilier,Centre,6.0,120.7
+2025-09-25,Casque,Accessoires,Nord,3.0,253.31
+2025-09-27,Clavier,Informatique,Centre,3.0,194.37
+2025-09-27,Lampe,Mobilier,Est,7.0,129.31
+2025-09-27,Casque,Accessoires,Centre,8.0,226.49
+2025-09-27,Casque,Accessoires,Centre,4.0,253.25
+2025-09-28,Cahier,Papeterie,Est,3.0,12.48
+2025-09-28,Clavier,Informatique,Nord,2.0,188.28
+2025-09-28,Ecran,Informatique,Sud,5.0,1470.24
+2025-09-28,Ecran,Informatique,Centre,3.0,1604.51
+2025-09-29,Stylo,Papeterie,Sud,4.0,5.46
+2025-09-29,Ecran,Informatique,Est,7.0,1505.31
+2025-09-29,Ecran,Informatique,Est,4.0,1474.95
+2025-09-29,Casque,Accessoires,Nord,3.0,264.34
+2025-09-30,Chaise,Mobilier,Centre,5.0,667.77
+2025-09-30,Souris,Informatique,Sud,4.0,86.32
+2025-09-30,Chaise,Mobilier,Sud,5.0,712.6
+2025-09-30,Ecran,Informatique,Nord,4.0,1574.69
+2025-10-01,Sac a dos,Accessoires,Nord,3.0,213.89
+2025-10-01,Sac a dos,Accessoires,Sud,5.0,237.89
+2025-10-01,Casque,Accessoires,Centre,4.0,265.79
+2025-10-01,Clavier,Informatique,Nord,4.0,162.69
+2025-10-01,Cahier,Papeterie,Centre,4.0,11.99
+2025-10-01,Cable USB,Accessoires,Sud,4.0,36.77
+2025-10-01,Ecran,Informatique,Nord,2.0,1460.02
+2025-10-02,Stylo,Papeterie,Centre,4.0,5.45
+2025-10-02,Lampe,Mobilier,Sud,7.0,130.33
+2025-10-03,Lampe,Mobilier,Centre,6.0,109.65
+2025-10-04,Souris,Informatique,Nord,1.0,97.69
+2025-10-04,Casque,Accessoires,Nord,5.0,249.33
+2025-10-05,Souris,Informatique,Nord,5.0,95.91
+2025-10-05,Souris,Informatique,Centre,8.0,94.06
+2025-10-05,Stylo,Papeterie,Centre,4.0,5.18
+2025-10-05,Cahier,Papeterie,Centre,4.0,12.43
+2025-10-06,Stylo,Papeterie,Centre,3.0,5.24
+2025-10-06,Ecran,Informatique,Centre,11.0,1388.39
+2025-10-06,Sac a dos,Accessoires,Nord,7.0,224.39
+2025-10-07,Casque,Accessoires,Nord,5.0,227.66
+2025-10-07,Casque,Accessoires,Est,10.0,231.42
+2025-10-08,Chaise,Mobilier,Nord,6.0,686.22
+2025-10-08,Casque,Accessoires,Centre,4.0,234.68
+2025-10-09,Sac a dos,Accessoires,Sud,4.0,205.68
+2025-10-10,Chaise,Mobilier,Sud,3.0,712.79
+2025-10-10,Cable USB,Accessoires,Centre,4.0,31.68
+2025-10-10,Casque,Accessoires,Centre,3.0,241.51
+2025-10-10,Cable USB,Accessoires,Centre,2.0,35.01
+2025-10-11,Stylo,Papeterie,Centre,3.0,5.06
+2025-10-12,Lampe,Mobilier,Centre,4.0,115.65
+2025-10-12,Lampe,Mobilier,Centre,4.0,120.67
+2025-10-12,Casque,Accessoires,Est,9.0,240.28
+2025-10-12,Stylo,Papeterie,Sud,9.0,5.38
+2025-10-12,Souris,Informatique,Centre,6.0,92.82
+2025-10-12,Chaise,Mobilier,Nord,5.0,597.86
+2025-10-13,Cable USB,Accessoires,Nord,3.0,34.48
+2025-10-13,Lampe,Mobilier,Centre,2.0,114.91
+2025-10-13,Chaise,Mobilier,Sud,3.0,686.08
+2025-10-14,Chaise,Mobilier,Centre,6.0,665.01
+2025-10-14,Lampe,Mobilier,Centre,5.0,127.16
+2025-10-14,Cahier,Papeterie,Centre,2.0,13.07
+2025-10-14,Souris,Informatique,Est,1.0,88.46
+2025-10-15,Souris,Informatique,Centre,8.0,83.69
+2025-10-16,Sac a dos,Accessoires,Centre,7.0,210.88
+2025-10-16,Lampe,Mobilier,Nord,7.0,113.86
+2025-10-16,Casque,Accessoires,Est,3.0,234.64
+2025-10-16,Cahier,Papeterie,Centre,6.0,12.71
+2025-10-16,Cable USB,Accessoires,Nord,5.0,34.87
+2025-10-16,Lampe,Mobilier,Centre,1.0,125.94
+2025-10-16,Souris,Informatique,Centre,3.0,84.5
+2025-10-17,Souris,Informatique,Est,5.0,93.99
+2025-10-18,Sac a dos,Accessoires,Est,4.0,218.82
+2025-10-18,Lampe,Mobilier,Est,3.0,129.88
+2025-10-18,Clavier,Informatique,Nord,6.0,187.74
+2025-10-18,Clavier,Informatique,Est,7.0,187.39
+2025-10-18,Sac a dos,Accessoires,Centre,3.0,229.7
+2025-10-20,Chaise,Mobilier,Est,3.0,619.86
+2025-10-21,Chaise,Mobilier,Sud,6.0,622.24
+2025-10-21,Clavier,Informatique,Nord,2.0,186.42
+2025-10-22,Ecran,Informatique,Centre,4.0,1539.04
+2025-10-22,Lampe,Mobilier,Centre,4.0,111.35
+2025-10-22,Casque,Accessoires,Sud,2.0,267.14
+2025-10-22,Casque,Accessoires,Centre,6.0,231.52
+2025-10-22,Lampe,Mobilier,Sud,4.0,120.18
+2025-10-23,Cable USB,Accessoires,Centre,1.0,33.61
+2025-10-23,Souris,Informatique,,1.0,84.4
+2025-10-23,Cahier,Papeterie,Nord,,11.1
+2025-10-23,Sac a dos,Accessoires,Est,2.0,229.59
+2025-10-23,Sac a dos,Accessoires,Sud,9.0,214.98
+2025-10-24,Chaise,Mobilier,Sud,3.0,636.24
+2025-10-24,Stylo,Papeterie,Centre,4.0,4.98
+2025-10-24,Cable USB,Accessoires,Nord,2.0,34.08
+2025-10-25,Souris,Informatique,Est,5.0,81.65
+2025-10-25,Cahier,Papeterie,Nord,6.0,13.16
+2025-10-26,Cable USB,Accessoires,Nord,6.0,32.45
+2025-10-27,Ecran,Informatique,Centre,3.0,1480.64
+2025-10-27,Casque,Accessoires,Est,4.0,229.21
+2025-10-27,Chaise,Mobilier,Est,5.0,590.17
+2025-10-27,Cable USB,Accessoires,Centre,5.0,34.04
+2025-10-29,Stylo,Papeterie,Centre,2.0,4.63
+2025-10-29,Clavier,Informatique,,2.0,176.56
+2025-10-30,Clavier,Informatique,Sud,2.0,162.79
+2025-10-30,Stylo,Papeterie,Sud,5.0,5.35
+2025-10-30,Ecran,Informatique,Sud,4.0,1611.98
+2025-10-30,Cable USB,Accessoires,Nord,5.0,36.13
+2025-10-31,Ecran,Informatique,Centre,2.0,1359.53
+2025-10-31,Souris,Informatique,Nord,4.0,81.86
+2025-11-01,Clavier,Informatique,Centre,3.0,173.82
+2025-11-01,Ecran,Informatique,Sud,3.0,1635.48
+2025-11-01,Chaise,Mobilier,Sud,3.0,676.93
+2025-11-02,Clavier,Informatique,Est,3.0,168.75
+2025-11-02,Lampe,Mobilier,Sud,2.0,113.86
+2025-11-02,Lampe,Mobilier,Nord,2.0,118.76
+2025-11-03,Ecran,Informatique,Centre,2.0,1535.66
+2025-11-04,Souris,Informatique,Centre,3.0,97.29
+2025-11-05,Casque,Accessoires,Nord,5.0,241.09
+2025-11-05,Stylo,Papeterie,Centre,1.0,5.07
+2025-11-05,Chaise,Mobilier,Centre,8.0,684.24
+2025-11-05,Lampe,Mobilier,Sud,1.0,122.6
+2025-11-06,Clavier,Informatique,Centre,9.0,194.9
+2025-11-06,Cahier,Papeterie,Est,2.0,11.62
+2025-11-06,Cahier,Papeterie,Centre,3.0,11.19
+2025-11-06,Clavier,Informatique,Nord,3.0,183.43
+2025-11-06,Stylo,Papeterie,Nord,5.0,5.08
+2025-11-06,Chaise,Mobilier,Centre,1.0,661.61
+2025-11-07,Cahier,Papeterie,Nord,1.0,10.89
+2025-11-07,Cable USB,Accessoires,Est,5.0,36.18
+2025-11-07,Stylo,Papeterie,Centre,2.0,5.03
+2025-11-08,Cable USB,Accessoires,Centre,1.0,34.7
+2025-11-08,Stylo,Papeterie,Centre,3.0,5.15
+2025-11-09,Stylo,Papeterie,Nord,2.0,4.8
+2025-11-09,Lampe,Mobilier,Est,2.0,109.84
+2025-11-11,Ecran,Informatique,Centre,5.0,1360.35
+2025-11-11,Chaise,Mobilier,Nord,7.0,700.11
+2025-11-12,Clavier,Informatique,Nord,3.0,179.89
+2025-11-12,Ecran,Informatique,Centre,5.0,1551.14
+2025-11-12,Cahier,Papeterie,Centre,3.0,11.52
+2025-11-13,Souris,Informatique,Centre,3.0,91.62
+2025-11-13,Casque,Accessoires,Est,4.0,262.11
+2025-11-13,Clavier,Informatique,Centre,2.0,193.44
+2025-11-13,Souris,Informatique,Centre,2.0,94.79
+2025-11-13,Clavier,Informatique,Centre,6.0,168.92
+2025-11-13,Ecran,Informatique,Sud,5.0,1395.33
+2025-11-14,Casque,Accessoires,Sud,2.0,262.67
+2025-11-16,Cable USB,Accessoires,Est,6.0,32.35
+2025-11-16,Stylo,Papeterie,Nord,2.0,5.0
+2025-11-16,Sac a dos,Accessoires,Sud,,226.06
+2025-11-16,Clavier,Informatique,Centre,1.0,184.8
+2025-11-16,Sac a dos,Accessoires,Centre,4.0,219.94
+2025-11-17,Sac a dos,Accessoires,Centre,2.0,233.4
+2025-11-18,Ecran,Informatique,Sud,1.0,1409.95
+2025-11-18,Ecran,Informatique,Sud,2.0,1531.8
+2025-11-18,Lampe,Mobilier,Centre,2.0,115.51
+2025-11-19,Cable USB,Accessoires,Centre,1.0,38.37
+2025-11-19,Sac a dos,Accessoires,Sud,1.0,233.03
+2025-11-20,Cable USB,Accessoires,Nord,3.0,31.65
+2025-11-21,Clavier,Informatique,Centre,6.0,165.57
+2025-11-21,Chaise,Mobilier,Sud,2.0,639.2
+2025-11-21,Stylo,Papeterie,Centre,1.0,5.05
+2025-11-22,Lampe,Mobilier,Centre,2.0,116.13
+2025-11-22,Lampe,Mobilier,Nord,3.0,110.54
+2025-11-23,Ecran,Informatique,Est,3.0,1636.67
+2025-11-23,Clavier,Informatique,Est,6.0,187.39
+2025-11-23,Sac a dos,Accessoires,Centre,4.0,222.69
+2025-11-24,Casque,Accessoires,Centre,3.0,270.07
+2025-11-25,Chaise,Mobilier,Nord,6.0,691.56
+2025-11-25,Cahier,Papeterie,Nord,1.0,12.76
+2025-11-26,Chaise,Mobilier,Sud,1.0,653.82
+2025-11-26,Lampe,Mobilier,Nord,1.0,131.81
+2025-11-26,Cable USB,Accessoires,Centre,4.0,37.4
+2025-11-27,Sac a dos,Accessoires,Centre,2.0,228.21
+2025-11-27,Cable USB,Accessoires,Centre,4.0,33.68
+2025-11-27,Stylo,Papeterie,Nord,1.0,5.04
+2025-11-28,Casque,Accessoires,Nord,2.0,263.91
+2025-11-28,Sac a dos,Accessoires,Centre,4.0,228.52
+2025-11-28,Sac a dos,Accessoires,Sud,3.0,220.24
+2025-11-28,Clavier,Informatique,Nord,1.0,192.89
+2025-11-28,Cahier,Papeterie,Centre,4.0,12.26
+2025-11-29,Stylo,Papeterie,Est,1.0,4.6
+2025-11-29,Ecran,Informatique,Nord,3.0,1416.26
+2025-11-29,Souris,Informatique,Centre,3.0,97.38
+2025-11-29,Chaise,Mobilier,Nord,2.0,681.42
+2025-11-29,Souris,Informatique,Sud,1.0,96.3
+2025-11-30,Cahier,Papeterie,Sud,3.0,12.38
+2025-12-01,Ecran,Informatique,Est,5.0,1608.75
+2025-12-01,Ecran,Informatique,Sud,,1536.44
+2025-12-02,Lampe,Mobilier,Centre,1.0,128.68
+2025-12-02,Lampe,Mobilier,Sud,9.0,121.25
+2025-12-03,Cahier,Papeterie,Sud,2.0,12.12
+2025-12-03,Chaise,Mobilier,Centre,5.0,598.69
+2025-12-03,Cable USB,Accessoires,Sud,3.0,32.75
+2025-12-03,Lampe,Mobilier,Centre,2.0,109.2
+2025-12-04,Lampe,Mobilier,Nord,2.0,125.11
+2025-12-04,Casque,Accessoires,Est,2.0,265.1
+2025-12-04,Lampe,Mobilier,Sud,6.0,115.17
+2025-12-04,Clavier,Informatique,Centre,2.0,167.79
+2025-12-05,Stylo,Papeterie,Est,4.0,4.51
+2025-12-05,Stylo,Papeterie,Centre,1.0,4.71
+2025-12-05,Clavier,Informatique,Est,2.0,186.81
+2025-12-05,Casque,Accessoires,Centre,4.0,253.4
+2025-12-06,Chaise,Mobilier,Centre,2.0,662.17
+2025-12-06,Cable USB,Accessoires,Sud,2.0,34.32
+2025-12-06,Clavier,Informatique,Nord,2.0,186.45
+2025-12-07,Clavier,Informatique,Nord,2.0,166.77
+2025-12-07,Lampe,Mobilier,Centre,4.0,128.92
+2025-12-07,Clavier,Informatique,Est,4.0,177.31
+2025-12-08,Clavier,Informatique,Est,2.0,187.58
+2025-12-08,Ecran,Informatique,Nord,3.0,1464.82
+2025-12-08,Clavier,Informatique,Centre,2.0,186.32
+2025-12-08,Casque,Accessoires,Sud,2.0,257.67
+2025-12-08,Chaise,Mobilier,Nord,5.0,623.36
+2025-12-08,Stylo,Papeterie,Sud,5.0,4.89
+2025-12-08,Casque,Accessoires,Sud,1.0,226.84
+2025-12-09,Cahier,Papeterie,,1.0,12.96
+2025-12-09,Cahier,Papeterie,,1.0,11.22
+2025-12-09,Cable USB,Accessoires,Centre,4.0,34.75
+2025-12-10,Souris,Informatique,Centre,3.0,88.65
+2025-12-10,Casque,Accessoires,Centre,6.0,258.86
+2025-12-11,Cable USB,Accessoires,Nord,,34.87
+2025-12-11,Cable USB,Accessoires,Nord,4.0,33.44
+2025-12-11,Chaise,Mobilier,Centre,3.0,664.8
+2025-12-13,Cahier,Papeterie,Centre,3.0,12.78
+2025-12-13,Sac a dos,Accessoires,Nord,1.0,238.52
+2025-12-14,Cable USB,Accessoires,Centre,5.0,37.17
+2025-12-14,Chaise,Mobilier,Nord,5.0,607.63
+2025-12-14,Cable USB,Accessoires,Est,5.0,35.91
+2025-12-14,Cahier,Papeterie,Sud,5.0,11.97
+2025-12-14,Chaise,Mobilier,Est,4.0,598.67
+2025-12-17,Casque,Accessoires,Nord,1.0,230.92
+2025-12-18,Ecran,Informatique,,1.0,1468.97
+2025-12-18,Sac a dos,Accessoires,Centre,3.0,198.46
+2025-12-18,Cahier,Papeterie,Centre,2.0,11.05
+2025-12-18,Souris,Informatique,Sud,,95.46
+2025-12-19,Clavier,Informatique,Nord,,185.51
+2025-12-19,Casque,Accessoires,Centre,4.0,263.78
+2025-12-20,Sac a dos,Accessoires,Nord,2.0,236.16
+2025-12-20,Souris,Informatique,,1.0,90.68
+2025-12-20,Lampe,Mobilier,Est,1.0,130.66
+2025-12-20,Ecran,Informatique,Centre,6.0,1546.03
+2025-12-21,Clavier,Informatique,Nord,3.0,182.14
+2025-12-21,Chaise,Mobilier,Nord,4.0,663.0
+2025-12-21,Chaise,Mobilier,Centre,3.0,661.28
+2025-12-21,Lampe,Mobilier,Centre,3.0,109.73
+2025-12-22,Lampe,Mobilier,Centre,4.0,110.68
+2025-12-22,Casque,Accessoires,Nord,4.0,257.92
+2025-12-22,Cahier,Papeterie,Est,4.0,11.58
+2025-12-22,Souris,Informatique,Centre,,87.39
+2025-12-23,Ecran,Informatique,Sud,2.0,1386.96
+2025-12-23,Ecran,Informatique,Nord,3.0,1553.8
+2025-12-23,Clavier,Informatique,Sud,6.0,197.13
+2025-12-24,Cahier,Papeterie,Sud,4.0,10.91
+2025-12-24,Clavier,Informatique,Centre,3.0,184.56
+2025-12-25,Cahier,Papeterie,Centre,5.0,11.21
+2025-12-26,Ecran,Informatique,Est,,1535.21
+2025-12-26,Chaise,Mobilier,Sud,5.0,708.85
+2025-12-27,Chaise,Mobilier,Centre,7.0,609.19
+2025-12-27,Ecran,Informatique,Centre,2.0,1463.6
+2025-12-27,Cahier,Papeterie,Est,3.0,11.1
+2025-12-27,Lampe,Mobilier,Nord,3.0,119.76
+2025-12-27,Lampe,Mobilier,Sud,3.0,120.53
+2025-12-28,Casque,Accessoires,Sud,1.0,230.15
+2025-12-28,Lampe,Mobilier,Est,1.0,108.75
+2025-12-29,Casque,Accessoires,Sud,4.0,268.05
+2025-12-29,Ecran,Informatique,Centre,5.0,1642.64
+2025-12-29,Chaise,Mobilier,Centre,2.0,647.24
+2025-12-29,Ecran,Informatique,Sud,2.0,1436.65
+2025-12-29,Chaise,Mobilier,Est,5.0,666.1
+2025-12-29,Souris,Informatique,Centre,5.0,89.29
+2025-12-30,Clavier,Informatique,Nord,4.0,171.4
+2025-12-30,Casque,Accessoires,Centre,3.0,267.95
+2025-12-30,Cable USB,Accessoires,Nord,2.0,34.82
+2025-12-31,Casque,Accessoires,Centre,5.0,273.35
