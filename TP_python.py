@@ -488,7 +488,7 @@ sns.pairplot(
 )
 plt.show()
 
-print("=======================tp3_Exercice 5=======================")
+print("=======================tp3_Exercice 5========================")
 
 categories = ["Option A", "Option B"]
 valeurs = [97, 99]
