@@ -357,11 +357,6 @@ print("Moyenne glissante sur 4 semaines :\n", moyenne_glissante_4s)
 print("=========================================================tp3=========================================================")
 
 
-
-
-
-
-
 print("=======================tp3_Exercice 1=======================")
 
 x = np.linspace(0, 4 * np.pi, 500)
@@ -369,7 +364,7 @@ f = np.exp(-x / 4) * np.cos(2 * x)
 sup = np.exp(-x / 4)
 inf = -np.exp(-x / 4)
 
-fig, ax = plt.subplots(figsize=(6, 3.2))
+fig, ax = plt.subplots(figsize=(6, 4,5))
 
 ax.plot(x, f, label=r"$f(x) = e^{-x/4}\cos(2x)$", lw=2)
 ax.plot(x, sup, label=r"enveloppe $\pm e^{-x/4}$", ls="--", color="gray", lw=1.2)
